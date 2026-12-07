@@ -1,0 +1,25 @@
+COLOVANNUSPORT — PRIMERA VERSIÓN
+
+Incluye portada, siete artículos iniciales, páginas institucionales, estilos, JavaScript, favicon, robots.txt, sitemap.xml y ads.txt.
+
+ANTES DE PUBLICAR:
+1. Completá el correo oficial y datos del responsable en contacto.html, sobre-nosotros.html y politica-privacidad.html.
+2. Revisá la política de privacidad según el alojamiento, analítica, cookies y anuncios que realmente uses. Este borrador no es asesoramiento legal.
+3. sitemap.xml contiene REEMPLAZAR-DOMINIO: sustituílo por la URL definitiva en todas las entradas. Agregá la URL del sitemap a robots.txt.
+4. Los seis artículos son borradores informativos. Antes de solicitar AdSense, enriquecelos con experiencia, entrevistas, datos comprobados, fuentes identificadas y autoría real. No publiques contenido superficial ni repetitivo.
+5. Utilizá fotografías propias o con licencia/permiso. No copies imágenes de clubes, medios o redes sociales sin autorización.
+6. Los espacios publicitarios aún no muestran anuncios. Activá AdSense solo después de aprobación y de implementar las opciones de privacidad/consentimiento que correspondan.
+7. Para un sitio comercial con anuncios, considerá Cloudflare Pages como alojamiento estático gratuito (revisá términos y condiciones vigentes). GitHub Pages no debe utilizarse como hosting gratuito de un negocio comercial.
+8. ads.txt está vacío a propósito. Pegá allí únicamente la línea exacta proporcionada por AdSense cuando corresponda.
+
+PUBLICAR EN CLOUDFLARE PAGES:
+- Creá una cuenta en https://dash.cloudflare.com/
+- Abrí Workers & Pages > Create > Pages > Upload assets (la interfaz puede variar).
+- Subí el contenido de esta carpeta, manteniendo index.html en la raíz.
+- Elegí un nombre de proyecto y desplegá. La URL será del tipo https://nombre.pages.dev.
+- Luego actualizá sitemap.xml y robots.txt con esa URL.
+
+SEO:
+- No existe garantía de primeras posiciones ni de aprobación de AdSense.
+- Añadí fuentes, enlaces internos, fechas reales de actualización y artículos originales útiles.
+- Configurá Google Search Console y enviá el sitemap una vez publicada la web.

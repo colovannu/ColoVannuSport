@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Cuando tengas la URL definitiva, agregá: Sitemap: https://TU-DOMINIO/sitemap.xml
